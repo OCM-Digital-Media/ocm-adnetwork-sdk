@@ -13,38 +13,43 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OCMAdNetworkIOS",
-            url: "https://cdn.orangeclickmedia.com/sdk/1.2.8/OCMAdNetworkIOS.xcframework.zip",
-            checksum: "8e701bbb83196c97e4eeb75c4d8de038ba940531da8dd0b1be2f59962ded2ea9"
+            url: "https://cdn.orangeclickmedia.com/sdk/1.3.0/OCMAdNetworkIOS.xcframework.zip",
+            checksum: "65b4a41dffde8c00331df2a84c9667d5930ca55035b0be498a1ad5eda2eb2ca0"
         ),
         .binaryTarget(
             name: "PrebidMobile",
-            url: "https://cdn.orangeclickmedia.com/sdk/1.2.7/PrebidMobile.xcframework.zip",
-            checksum: "f789390f7278551e34299a78dc2650a4153a4bc84a6ee5c81ca6eae26fd0b0a1"
+            url: "https://cdn.orangeclickmedia.com/sdk/1.3.0/PrebidMobile.xcframework.zip",
+            checksum: "162481ceb849c27fe5db5342fae601ce0c33d99df9c73d4d3fee993d1e36ee4d"
         ),
         .binaryTarget(
             name: "GoogleMobileAds",
-            url: "https://cdn.orangeclickmedia.com/sdk/1.0.6/GoogleMobileAds.xcframework.zip",
-            checksum: "de3580f7a70d68618ba342132155fd6ef270ea26a055ad17ff511ecf114a9622"
+            url: "https://cdn.orangeclickmedia.com/sdk/1.3.0/GoogleMobileAds.xcframework.zip",
+            checksum: "c890ce966ba11631cdbdb98d5cde141980339870ba3dc1a17e8b0972b7c09ccf"
         ),
         .binaryTarget(
             name: "UserMessagingPlatform",
-            url: "https://cdn.orangeclickmedia.com/sdk/1.0.6/UserMessagingPlatform.xcframework.zip",
-            checksum: "b94c0188bb2af6fa8b4cf7933728d5c6b4ba117d697632f3d0ce0d0ab14c4b93"
+            url: "https://cdn.orangeclickmedia.com/sdk/1.3.0/UserMessagingPlatform.xcframework.zip",
+            checksum: "d1c5b2180c607345168a10b62999bba7a8b0b4d49fa12df702cfdd25f6061d63"
         ),
         .binaryTarget(
             name: "OutbrainSDK",
-            url: "https://cdn.orangeclickmedia.com/sdk/1.1.2/OutbrainSDK.xcframework.zip",
-            checksum: "51fa3218df9c0c9d41353fcd36e5556cf99c2d6d07cdeaedb16cce6e94e46de4"
+            url: "https://cdn.orangeclickmedia.com/sdk/1.3.0/OutbrainSDK.xcframework.zip",
+            checksum: "ba6061b39af2ab8dae20c3d7b18a73680c1def6bdfe54a22756c75910fe02b61"
         ),
         .binaryTarget(
             name: "TeadsSDK",
-            url: "https://cdn.orangeclickmedia.com/sdk/1.1.2/TeadsSDK.xcframework.zip",
-            checksum: "67f7469e061b7a3b6cd4d7a88ef1efa8e4cc3fd657218021fb35cef1da8a932a"
+            url: "https://cdn.orangeclickmedia.com/sdk/1.3.0/TeadsSDK.xcframework.zip",
+            checksum: "076d777be0a84721fc96187aacc287b80e2dda4eb66aea1d254ab840b9d09e8f"
         ),
         .binaryTarget(
-            name: "OMSDK_Teadstv",
-            url: "https://cdn.orangeclickmedia.com/sdk/1.1.2/OMSDK_Teadstv.xcframework.zip",
-            checksum: "8f2658914576eb36bc3c9dfbb6b6423bcd57e9441949eb4182eef2a532ab9b43"
+            name: "OMSDK_Teads",
+            url: "https://cdn.orangeclickmedia.com/sdk/1.3.0/OMSDK_Teads.xcframework.zip",
+            checksum: "c0245cf830722a4ab0e07ae649ae5f6191a2bc41ea7de9f72809fa3759deb82f"
+        ),
+        .binaryTarget(
+            name: "OMSDK_Prebidorg",
+            url: "https://cdn.orangeclickmedia.com/sdk/1.3.0/OMSDK_Prebidorg.xcframework.zip",
+            checksum: "3eb187511ed3a891933ee884746a4625ac89ac02529dc8fb3c61e5519c4275b5"
         ),
         .target(
             name: "ocm-ad-network-sdk-wrapper",
@@ -55,8 +60,8 @@ let package = Package(
                 "UserMessagingPlatform",
                 "OutbrainSDK",
                 "TeadsSDK",
-                "OMSDK_Teadstv"
-                
+                "OMSDK_Teads",
+                "OMSDK_Prebidorg"
             ],
             path: "Sources/ocm-ad-network-sdk-wrapper"
         )

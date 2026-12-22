@@ -7,7 +7,8 @@ import PrebidMobile
 import GoogleMobileAds
 import UserMessagingPlatform
 import OutbrainSDK
-import OMSDK_Teadstv
+import OMSDK_Teads
+import OMSDK_Prebidorg
 import TeadsSDK
 
 public enum ocm_ad_network_sdk {
